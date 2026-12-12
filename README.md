@@ -39,7 +39,7 @@ Pick the archive for your system on the [Releases](../../releases) page:
 ## Quick start
 
 Ready-to-edit launch scripts are included for the main coins (`miner-<coin>.sh` for Linux/macOS,
-`miner-<coin>.bat` for Windows). Open one, put in your wallet, run it — or start the miner by hand:
+`miner-<coin>.bat` for Windows), and for the Epic Cash duals `miner-epic-xmr` and `miner-epic-scash`. Open one, put in your wallet, run it — or start the miner by hand:
 
 ```
 cpuminer-rplant -a <algo> -o <port> -u <WALLET>.<worker>
@@ -144,6 +144,7 @@ The pool's coins this miner mines (`-o` = the pool port):
 | SatoshiCash (SCASH) | `rx/scash` | 7019 |
 | Tidecoin (TDC) | `yespowertide` | 7059 |
 | Yenten (YTN) | `yespowerr16` | 3382 |
+| Zecnero (ZMR) | `rx/zecnero2` | 7135 |
 | Zephyr (ZEPH) | `rx/0` | 7100 |
 | Zycord (ZCD) | `rx/2` | 7197 |
 
@@ -166,7 +167,7 @@ Usage: cpuminer-rplant [OPTIONS]
                               randomzqvx     Zerqavon (ZQVX)
                               rx/pbc         Privacy Bank Chain (PBC)
                               rx/vrl         Virel (VRL)
-                              rx/zecnero     Zecnero (ZMR)
+                              rx/zecnero2    Zecnero (ZMR)
                               rx/opca        Opacra (OPCA)
                               rx/grox        Grox (GROX)
                               rx/epic        Epic Cash (EPIC)
